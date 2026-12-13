@@ -73,13 +73,13 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 18ch; }
 .fine { margin-top: 14px; font-size: .9rem; color: var(--dust); }
 .fine a { color: var(--paper); }
 
-/* fejlesztési állapot: a webes változat még készül */
+/* állapotjelző a hős fölött */
 .status {
   display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; padding: 7px 16px 7px 12px; border-radius: 999px;
   background: var(--wood); box-shadow: inset 0 0 0 1px var(--line); font-size: .9rem; font-weight: 600; line-height: 1.35;
 }
-.status-dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--orange); animation: pulse 2s ease-in-out infinite; }
-@keyframes pulse { 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--orange) 25%, transparent); } }
+.status-dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--mint); animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--mint) 25%, transparent); } }
 
 .hero-stage { position: relative; display: grid; place-items: center end; min-height: 640px; }
 .scribble { position: absolute; top: 0; left: -14%; width: 92%; height: 100%; overflow: visible; }
@@ -150,8 +150,20 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 18ch; }
 .dl-card details { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--dust); }
 .dl-card summary { cursor: pointer; font-weight: 600; }
 .dl-card code { display: block; margin-top: 8px; font-size: .78rem; overflow-wrap: anywhere; color: var(--paper); }
-.dl-card.wip { background: transparent; border: 2px dashed color-mix(in srgb, var(--orange) 55%, var(--line)); }
-.dl-card.wip h3 { margin-bottom: 10px; }
+.dl-card.web-card { background: transparent; box-shadow: inset 0 0 0 2px var(--line); }
+.dl-card.web-card h3 { margin-bottom: 10px; }
+.dl-card.web-card .btn { margin-top: 18px; }
+.dl-more { display: inline-block; margin: 18px 0 0 16px; font-weight: 600; font-size: .95rem; }
+
+/* ---------- web és iPhone ---------- */
+.web { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.web-text > .btn { margin-top: 28px; }
+.web-video { margin: 0; justify-self: center; width: 100%; max-width: 340px; }
+.web-video video {
+  display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 34px; background: #0d0a08;
+  box-shadow: 0 0 0 10px #0d0a08, 0 0 0 12px var(--wood-2), 0 40px 80px rgba(0, 0, 0, .55);
+}
+.web-video figcaption { margin-top: 26px; text-align: center; font-size: .9rem; color: var(--dust); }
 
 /* ---------- funkciók ---------- */
 .features { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
@@ -253,7 +265,6 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 18ch; }
 /* ---------- zárás ---------- */
 .last { text-align: center; display: grid; justify-items: center; gap: 22px; }
 .last h2 { max-width: none; }
-.last .fine { margin-top: -8px; }
 .faq details p a { color: var(--paper); }
 .foot { max-width: var(--wrap); margin: 0 auto; padding: 28px var(--gutter) 40px; border-top: 1px solid var(--line); color: var(--dust); font-size: .85rem; }
 
@@ -261,7 +272,7 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 18ch; }
 @media (max-width: 900px) {
   .top-nav { display: none; }
   .top .btn { margin-left: auto; }
-  .hero, .features, .calc, .dl { grid-template-columns: 1fr; }
+  .hero, .features, .calc, .dl, .web { grid-template-columns: 1fr; }
   .hero-stage { min-height: 600px; place-items: center; }
   .scribble { left: -6%; width: 112%; }
   .phone { margin-right: 0; }
@@ -273,7 +284,7 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 18ch; }
 @media (max-width: 420px) {
   .phone { width: 272px; }
   .screen { height: 560px; }
-  .cta .btn, .dl-main .btn { width: 100%; }
+  .cta .btn, .dl-main .btn, .web-text > .btn { width: 100%; }
   .calc-out { grid-template-columns: 1fr; gap: 8px; }
   .calc-add > span, .calc-target > span { width: 100%; }
 }

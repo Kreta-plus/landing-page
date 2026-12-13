@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#221a15">
   <title>Fecnify – a KRÉTA-d, átláthatóan</title>
-  <meta name="description" content="Fecnify: jegyek, órarend, házi és statisztikák egy helyen, a saját neveiddel és színeiddel. Nem hivatalos KRÉTA-kliens diákoknak: töltsd le Androidra, a webes változat fejlesztés alatt áll.">
+  <meta name="description" content="Fecnify: jegyek, órarend, házi és statisztikák egy helyen, a saját neveiddel és színeiddel. Nem hivatalos KRÉTA-kliens diákoknak: használd böngészőben, iPhone-on, vagy töltsd le Androidra.">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,6 +17,7 @@
       <a href="#tud">Mit tud?</a>
       <a href="#szamolo">Jegyszámoló</a>
       <a href="#kinezet">Kinézet</a>
+      <a href="#web">iPhone</a>
       <a href="#gyik">Kérdések</a>
     </nav>
     <a class="btn small" href="#letoltes">Letöltés</a>
@@ -26,12 +27,12 @@
     <!-- ---------- hős ---------- -->
     <section class="hero">
       <div class="hero-text">
-        <p class="status"><span class="status-dot" aria-hidden="true"></span>A webes változat még készül, Androidra már letölthető.</p>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Már böngészőben és iPhone-on is megy, Androidra letölthető.</p>
         <h1>A KRÉTA-d, végre átláthatóan.</h1>
         <p class="lead">Jegyek, órarend, házi és hiányzások egy helyen. Látod, hány ötös kell még, átnevezheted a tanáraidat, és olyan színű lesz, amilyet szeretnél.</p>
         <div class="cta">
           <a class="btn" href="https://raw.githubusercontent.com/Kreta-plus/ZsirKretaAndroidApp/main/updates/Fecnify-3.0.apk" data-apk><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Letöltés Androidra</a>
-          <a class="btn ghost" href="#letoltes">Hogyan telepítsem?</a>
+          <a class="btn ghost" href="https://fecnify.gergelybenji.hu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Megnyitás böngészőben</a>
         </div>
         <p class="fine" data-apk-meta>Verzió: 3.0 · 9,3 MB · Android 8.0 vagy újabb</p>
       </div>
@@ -87,7 +88,7 @@
           <li><div><b>Nyisd meg</b> a letöltött fájlt. Ha a telefon kéri, engedélyezd a böngésződnek az „ismeretlen alkalmazások telepítését”.</div></li>
           <li><div><b>Telepítsd,</b> és lépj be a KRÉTA-fiókoddal. Az új verziókat az app magától jelzi, nem kell ide visszajönnöd.</div></li>
         </ol>
-        <p class="fine">Csak Androidra (8.0 vagy újabb), iPhone-ra egyelőre nincs. A korábbi verziók a <a href="https://github.com/Kreta-plus/ZsirKretaAndroidApp" data-repo target="_blank" rel="noopener noreferrer">GitHubon</a> vannak.</p>
+        <p class="fine">Az APK Androidra (8.0 vagy újabb) való. iPhone-on és gépen a <a href="#web">webes változatot</a> használd. A korábbi verziók a <a href="https://github.com/Kreta-plus/ZsirKretaAndroidApp" data-repo target="_blank" rel="noopener noreferrer">GitHubon</a> vannak.</p>
       </div>
 
       <aside class="dl-side">
@@ -98,11 +99,34 @@
             <li>A ZsírKréta új neve Fecnify: telepítsd, és a belépésed meg a beállításaid átkerülnek, nem kell újra belépned</li>
           </ul>
         </div>
-        <div class="dl-card wip">
-          <h3>🚧 A webes alkalmazás még készül</h3>
-          <p>A böngészős változaton még dolgozunk, ezért most nem lehet megnyitni. Amíg elkészül, használd az Android appot. Ha szeretnéd tudni, mikor indul, gyere a <a href="https://discord.gg/ufyyQUxnKG" target="_blank" rel="noopener noreferrer">Discord-szerverünkre</a>.</p>
+        <div class="dl-card web-card">
+          <h3>💻 Gépen vagy iPhone-on?</h3>
+          <p>A Fecnify böngészőből is megy, telepítés nélkül. iPhone-on a kezdőképernyőre is kiteheted, és úgy működik, mint egy app.</p>
+          <a class="btn small" href="https://fecnify.gergelybenji.hu" target="_blank" rel="noopener noreferrer">Megnyitás böngészőben</a>
+          <a class="dl-more" href="#web">Így teszed fel iPhone-ra →</a>
         </div>
       </aside>
+    </section>
+
+    <!-- ---------- web és iPhone ---------- -->
+    <section class="web" id="web">
+      <div class="web-text">
+        <h2>iPhone-on is, a böngészőből.</h2>
+        <p class="dl-lead">A webes változat mindent tud, amit az Android app. Gépen elég megnyitni, iPhone-on pedig a Safariból a kezdőképernyőre teheted. A videó végigvezet a telepítésen és az első belépésen.</p>
+        <a class="btn big" href="https://fecnify.gergelybenji.hu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>fecnify.gergelybenji.hu</a>
+        <ol class="dl-steps">
+          <li><div><b>Nyisd meg Safariban</b> a fecnify.gergelybenji.hu címet. A kezdőképernyőre tenni csak Safariból lehet.</div></li>
+          <li><div><b>Koppints a ··· gombra, majd a Megosztásra,</b> és görgess le a „Főképernyőhöz adás” lehetőségig.</div></li>
+          <li><div><b>Indítsd el a kezdőképernyőről,</b> fogadd el az ÁSZF-et, és lépj be a KRÉTA oldalán a videóban mutatott módon.</div></li>
+        </ol>
+      </div>
+      <figure class="web-video">
+        <video controls playsinline muted preload="none" poster="IOS_install/poster.jpg" width="1080" height="1920" aria-label="Videó: a Fecnify telepítése és a belépés iPhone-on">
+          <source src="IOS_install/video.mp4" type="video/mp4">
+          A böngésződ nem tudja lejátszani a videót. <a href="IOS_install/video.mp4">Töltsd le innen.</a>
+        </video>
+        <figcaption>Telepítés és belépés iPhone-on, lépésről lépésre (1,5 perc)</figcaption>
+      </figure>
     </section>
 
     <!-- ---------- funkciók ---------- -->
@@ -119,7 +143,7 @@
         <li><span class="dot o">🎒</span><div><h3>Táska</h3><p>Megadod, mit kell vinni az egyes órákra, és este kiírja, mi kerüljön a táskába holnapra.</p></div></li>
         <li><span class="dot y">🏷️</span><div><h3>Saját nevek</h3><p>A „Magyar nyelv és irodalom” lehet egyszerűen „Irodalom”, a tanáraid pedig azon a néven szerepelnek, ahogy te hívod őket.</p></div></li>
         <li><span class="dot s">📸</span><div><h3>Story kép</h3><p>Egy gombnyomásra kész kép az átlagodról és a legjobb eredményeidről, Instagramra méretezve.</p></div></li>
-        <li><span class="dot g">🤖</span><div><h3>Androidon már most</h3><p>A natív Android alkalmazás már letölthető. A böngészős változat, ami gépen és iPhone-on is megy majd, fejlesztés alatt áll.</p></div></li>
+        <li><span class="dot g">🤖</span><div><h3>Android, iPhone, gép</h3><p>Androidra natív app, iPhone-on és gépen a böngészős változat. A beállításaidat egyikről a másikra is átviheted.</p></div></li>
       </ul>
     </section>
 
@@ -232,8 +256,8 @@
     <section class="faq" id="gyik">
       <h2>Kérdések</h2>
       <details>
-        <summary>Mikor lesz kész a webes változat?</summary>
-        <p>Még dolgozunk rajta, ezért most nem lehet megnyitni. Addig az Android app tudja ugyanezt. Amikor elindul, a <a href="https://discord.gg/ufyyQUxnKG" target="_blank" rel="noopener noreferrer">Discord-szerverünkön</a> szólunk.</p>
+        <summary>Van iPhone-ra is?</summary>
+        <p>Igen, a webes változattal. Nyisd meg Safariban a <a href="https://fecnify.gergelybenji.hu" target="_blank" rel="noopener noreferrer">fecnify.gergelybenji.hu</a> címet, és tedd ki a kezdőképernyőre. A <a href="#web">videó</a> lépésről lépésre megmutatja, a belépést is.</p>
       </details>
       <details>
         <summary>Miért nem a Play Áruházból kell letölteni? Biztonságos?</summary>
@@ -265,7 +289,7 @@
       <img src="img/logo.svg" alt="" width="72" height="72">
       <h2>Nézz bele egy perc alatt.</h2>
       <a class="btn" href="https://raw.githubusercontent.com/Kreta-plus/ZsirKretaAndroidApp/main/updates/Fecnify-3.0.apk" data-apk><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Letöltés Androidra</a>
-      <p class="fine">A webes változat hamarosan érkezik.</p>
+      <a class="btn ghost" href="https://fecnify.gergelybenji.hu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Megnyitás böngészőben</a>
     </section>
   </main>
 

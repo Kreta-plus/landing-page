@@ -1,5 +1,5 @@
 // ---------- Android letöltés ----------
-// A webes változat még fejlesztés alatt áll, ezért a gombok az Android APK-t töltik le. A legújabb verziót az app repójának
+// A data-apk gombok az Android APK-t töltik le (a webes változat külön linken van). A legújabb verziót az app repójának
 // updates/latest.json leírója adja meg (ugyanezt nézi az app beépített frissítője is). Először az új Fecnify repót nézzük;
 // amíg az nem érhető el, a régi ZsírKréta repót, ahol a „successor” mező a Fecnify APK-ra mutat. Ha egyik sem megy,
 // a HTML-ben lévő 3.0-s link marad.
